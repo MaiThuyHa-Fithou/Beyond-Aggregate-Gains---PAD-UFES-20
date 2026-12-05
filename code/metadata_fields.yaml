@@ -1,0 +1,54 @@
+{
+  "evidence_status": {
+    "D": "Recorded in Cau_hinh sheet of D results.xlsx for all three seeds",
+    "D8": "Recorded in D8 results.xlsx for all three seeds",
+    "DMA": "Inferred from saved D run fields and removing age for age_group using the supplied current pipeline. Historical fitted encoder/checkpoint not supplied; not directly authenticated."
+  },
+  "D": [
+    "age",
+    "gender",
+    "region",
+    "itch",
+    "grew",
+    "hurt",
+    "changed",
+    "bleed",
+    "elevation"
+  ],
+  "D8": [
+    "gender",
+    "region",
+    "itch",
+    "grew",
+    "hurt",
+    "changed",
+    "bleed",
+    "elevation"
+  ],
+  "configured_candidate_fields": [
+    "age",
+    "gender",
+    "region",
+    "skin_type",
+    "itch",
+    "grew",
+    "hurt",
+    "changed",
+    "bleed",
+    "elevation"
+  ],
+  "notes": [
+    "D recorded inputs have 9 fields, omitting skin_type. The source config lists 10 candidates; normalize_columns drops unavailable columns. Do not describe D as an authenticated 10-field run.",
+    "The static [10,8,9] warning in the collector did not account for runtime removal of unavailable columns. DMA 8-field input is plausible but needs historical checkpoint/encoder or logs."
+  ],
+  "DMA": [
+    "gender",
+    "region",
+    "itch",
+    "grew",
+    "hurt",
+    "changed",
+    "bleed",
+    "elevation"
+  ]
+}

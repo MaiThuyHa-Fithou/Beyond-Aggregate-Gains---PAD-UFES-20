@@ -1,0 +1,44 @@
+{
+  "active_dataset": "PAD-UFES-20",
+  "output_root": "/data/skin-baseline-outputs",
+  "download_from_kaggle": false,
+  "datasets": {
+    "PAD-UFES-20": {
+      "dataset_root": "/data/kaggle-cache/PAD-UFES-20",
+      "metadata_path": null,
+      "image_root": null,
+      "image_col": "img_id",
+      "label_col": "diagnostic",
+      "group_col": "patient_id",
+      "metadata_cols": [
+        "age", "gender", "region", "skin_type", "itch",
+        "grew", "hurt", "changed", "bleed", "elevation"
+      ],
+      "auxiliary_col": null,
+      "mask_col": null,
+      "mask_root": null,
+      "hdf5_path": null
+    }
+  },
+  "run_models": ["mtl"],
+  "mtl_variant": "vanilla",
+  "image_encoder": "efficientnet_b0",
+  "main_task": "diagnosis",
+  "auxiliary_tasks": ["malignancy", "age_group"],
+  "task_weights": {"diagnosis": 1.0, "malignancy": 0.5, "age_group": 0.2},
+  "fusion_dim": 256,
+  "dropout": 0.2,
+  "gradnorm_alpha": 1.5,
+  "cagrad_alpha": 0.4,
+  "epochs": 30,
+  "image_size": 224,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "validation_fraction": 0.2,
+  "pretrained": true,
+  "class_weighted_loss": true,
+  "seed": 42,
+  "num_workers": 8,
+  "use_amp": true
+}

@@ -1,0 +1,38 @@
+{
+  "seeds": [
+    "42",
+    "123",
+    "2026"
+  ],
+  "models": {
+    "D": {
+      "42": "predictions/D_seed42.csv",
+      "123": "predictions/D_seed123.csv",
+      "2026": "predictions/D_seed2026.csv"
+    },
+    "D8": {
+      "42": "predictions/D8_seed42.csv",
+      "123": "predictions/D8_seed123.csv",
+      "2026": "predictions/D8_seed2026.csv"
+    },
+    "D+M+A": {
+      "42": "predictions/DMA_diagnosis_seed42.csv",
+      "123": "predictions/DMA_diagnosis_seed123.csv",
+      "2026": "predictions/DMA_diagnosis_seed2026.csv"
+    }
+  },
+  "comparisons": [
+    [
+      "D+M+A",
+      "D"
+    ],
+    [
+      "D+M+A",
+      "D8"
+    ],
+    [
+      "D8",
+      "D"
+    ]
+  ]
+}
