@@ -1,0 +1,42 @@
+{
+  "split_checks": [
+    {
+      "seed": 42,
+      "images": 2298,
+      "patients": 1373,
+      "train": 1838,
+      "validation": 460,
+      "overlapping_patients": 0,
+      "six_model_sha256_equal": true,
+      "sha256": "852398c82955b14707dd212ddb9f49751c4e649cbcf9a23d666ebef0aee8342e"
+    },
+    {
+      "seed": 123,
+      "images": 2298,
+      "patients": 1373,
+      "train": 1838,
+      "validation": 460,
+      "overlapping_patients": 0,
+      "six_model_sha256_equal": true,
+      "sha256": "1f769f014afa43183e7fcc251b9652c9e2aa0ef08ff20514bff92a762e21bb3e"
+    },
+    {
+      "seed": 2026,
+      "images": 2298,
+      "patients": 1373,
+      "train": 1838,
+      "validation": 460,
+      "overlapping_patients": 0,
+      "six_model_sha256_equal": true,
+      "sha256": "075ece13b75649d207f269a3000b07c61809ccc05593dd1d71a14797704bc6f1"
+    }
+  ],
+  "prediction_files": 15,
+  "history_files": 9,
+  "unresolved_provenance": [
+    "Historical DMA metadata encoder/checkpoint absent",
+    "Supplied current DMA trainer saves best balanced accuracy, while predictions for seeds 42/123 match max Macro-F1 epochs; historical source mismatch",
+    "Original D8 export audit/checkpoint bytes not included; source selection is based on collected path provenance and matching label metrics"
+  ],
+  "status": "data integrity passed; historical training provenance limitations remain"
+}

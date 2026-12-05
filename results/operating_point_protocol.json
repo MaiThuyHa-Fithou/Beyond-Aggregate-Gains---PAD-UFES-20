@@ -1,0 +1,16 @@
+{
+  "approved_targets": [
+    0.9,
+    0.95
+  ],
+  "evaluation": "exploratory on validation only",
+  "selection": "maximize empirical sensitivity with specificity >= target; ties toward higher specificity",
+  "no_independent_calibration": true,
+  "no_external_test": true,
+  "targets": {
+    "MEL": "melanoma one-vs-rest",
+    "SCC": "squamous cell carcinoma one-vs-rest",
+    "malignant": "BCC+MEL+SCC vs ACK+NEV+SEK"
+  },
+  "uncertainty": "SD across three splits is descriptive, not a confidence interval; no threshold portability claimed"
+}

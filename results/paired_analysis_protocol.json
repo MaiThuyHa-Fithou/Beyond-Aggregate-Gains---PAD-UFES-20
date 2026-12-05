@@ -1,0 +1,31 @@
+{
+  "bootstrap_repetitions": 10000,
+  "permutation_repetitions": 10000,
+  "bootstrap_seed": 314159,
+  "permutation_seed": 271828,
+  "aggregation": "equal average of fixed split-specific metrics; no concatenation of repeated observations",
+  "cluster": "patient_id within each split; same multiplicities for both models",
+  "permutation": "swap both model predictions jointly for all images of a patient within each split",
+  "primary_tests": [
+    {
+      "comparison": "DMA minus D",
+      "p": 0.0268973102689731,
+      "holm_p": 0.0537946205379462
+    },
+    {
+      "comparison": "DMA minus D8",
+      "p": 0.0005999400059994001,
+      "holm_p": 0.0017998200179982003
+    },
+    {
+      "comparison": "D8 minus D",
+      "p": 0.09559044095590441,
+      "holm_p": 0.09559044095590441
+    }
+  ],
+  "holm_family": "exploratory correction across the three supplied Macro-F1 comparisons only",
+  "original_12_comparison_holm": "not reconstructable: predictions/p-values for the other baseline comparisons were not supplied",
+  "inference_scope": "conditional repeated validation; selected checkpoints and overlapping splits are not independent external tests",
+  "implementation": "unchanged paired_analysis_original.py explicit-list bootstrap and RNG order",
+  "original_script_sha256": "8e4221c0b170438b433fa2902c31ea8ddd4f6823e4fcc960f8ec6c10178408e1"
+}
