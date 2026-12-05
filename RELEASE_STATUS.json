@@ -1,0 +1,13 @@
+{
+  "requested_files_present": true,
+  "missing_file_count": 0,
+  "predictions": 15,
+  "histories": 9,
+  "locked_manifests": 3,
+  "result_tables": 6,
+  "numbered_figures": 5,
+  "analysis_from_supplied_predictions": "verified",
+  "historical_training_reproduction": "not fully authenticated; see UNRESOLVED_PROVENANCE.md",
+  "license": "Apache-2.0 for source code; PAD-UFES-20 retains upstream CC BY 4.0 attribution",
+  "operating_points": "author-approved exploratory validation at specificity targets 90% and 95%"
+}

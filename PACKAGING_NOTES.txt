@@ -1,0 +1,14 @@
+Completion notes
+
+- All requested paths are populated; see CHECKLIST.csv and RELEASE_STATUS.json.
+- Original collection inventory/notes are preserved in evidence/collection_original/.
+- All 15 prediction IDs are canonical basenames. Original prediction bytes remain in evidence/.
+- D8 source family follows the requested d8_from_original_checkpoints export; alternatives retained.
+- DMA histories use diagnosis-only loss in the canonical seven-column schema; raw histories retained.
+- D recorded metadata=9; D8 recorded metadata=8; DMA=8 inferred, not directly authenticated.
+- Current DMA checkpoint selector conflicts with supplied prediction-selected epochs for seeds 42/123.
+- Table 4 covers D/D8/DMA only. Original other baselines were not supplied as predictions.
+- Holm correction across three available comparisons is exploratory; original 12-test family is not reconstructed.
+- Operating points are exploratory on the same validation set at 90%/95% specificity targets.
+- Analysis dependencies pinned; historical training environment/source not fully authenticated.
+- Code license Apache-2.0 was explicitly chosen by the author; upstream data attribution retained.

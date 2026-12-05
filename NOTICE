@@ -1,0 +1,13 @@
+PAD-UFES-20 patient-aware validation artifact package
+
+The source code in this package is distributed under the Apache License,
+Version 2.0, as selected by the author. See LICENSE.
+
+Underlying dataset attribution:
+Pacheco, Andre G. C., and colleagues (2020), PAD-UFES-20: a skin lesion dataset
+composed of patient data and clinical images collected from smartphones,
+Mendeley Data, V1, DOI: 10.17632/zr7vgbcyr2.1.
+Official record: https://data.mendeley.com/datasets/zr7vgbcyr2/1
+The upstream dataset is licensed CC BY 4.0. This code license does not replace
+the dataset's terms. Images, ImageNet weights and model checkpoints are not
+included. Third-party software remains under its respective licenses.
