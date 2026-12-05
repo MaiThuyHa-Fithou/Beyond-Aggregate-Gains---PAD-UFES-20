@@ -1,0 +1,8 @@
+history/DMA_seed2026.csv: schema differs from D8; raw names/semantics retained, requires explicit harmonization.
+history/DMA_seed42.csv: schema differs from D8; raw names/semantics retained, requires explicit harmonization.
+history/DMA_seed123.csv: schema differs from D8; raw names/semantics retained, requires explicit harmonization.
+Ambiguous non-identical candidates for predictions/D8_seed42.csv; choose using --source-map.
+Ambiguous non-identical candidates for predictions/D8_seed123.csv; choose using --source-map.
+Ambiguous non-identical candidates for predictions/D8_seed2026.csv; choose using --source-map.
+requirements.txt copied from project; PyTorch/torchvision versions are not pinned there.
+METADATA DISCREPANCY: current source yields D/D8/DMA=[10, 8, 9], requested [10,8,8]. Historical DMA fields need evidence; no field silently removed.
