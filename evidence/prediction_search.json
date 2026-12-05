@@ -1,0 +1,212 @@
+[
+  {
+    "source": "/data/skin-baseline-outputs/PAD-UFES-20/late_fusion/predictions.csv",
+    "head": "D",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 42
+  },
+  {
+    "source": "/data/skin-baseline-outputs/PAD-UFES-20/mtl_vanilla/predictions_age_group.csv",
+    "head": "DMA_agegroup",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 42
+  },
+  {
+    "source": "/data/skin-baseline-outputs/PAD-UFES-20/mtl_vanilla/predictions_diagnosis.csv",
+    "head": "DMA_diagnosis",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 42
+  },
+  {
+    "source": "/data/skin-baseline-outputs/PAD-UFES-20/mtl_vanilla/predictions_malignancy.csv",
+    "head": "DMA_malignancy",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 42
+  },
+  {
+    "source": "/data/skin-baseline-outputs/seed_123/PAD-UFES-20/late_fusion/predictions.csv",
+    "head": "D",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 123
+  },
+  {
+    "source": "/data/skin-baseline-outputs/seed_123/PAD-UFES-20/mtl_vanilla/predictions_age_group.csv",
+    "head": "DMA_agegroup",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 123
+  },
+  {
+    "source": "/data/skin-baseline-outputs/seed_123/PAD-UFES-20/mtl_vanilla/predictions_diagnosis.csv",
+    "head": "DMA_diagnosis",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 123
+  },
+  {
+    "source": "/data/skin-baseline-outputs/seed_123/PAD-UFES-20/mtl_vanilla/predictions_malignancy.csv",
+    "head": "DMA_malignancy",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 123
+  },
+  {
+    "source": "/data/skin-baseline-outputs/seed_2026/PAD-UFES-20/late_fusion/predictions.csv",
+    "head": "D",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 2026
+  },
+  {
+    "source": "/data/skin-baseline-outputs/seed_2026/PAD-UFES-20/mtl_vanilla/predictions_age_group.csv",
+    "head": "DMA_agegroup",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 2026
+  },
+  {
+    "source": "/data/skin-baseline-outputs/seed_2026/PAD-UFES-20/mtl_vanilla/predictions_diagnosis.csv",
+    "head": "DMA_diagnosis",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 2026
+  },
+  {
+    "source": "/data/skin-baseline-outputs/seed_2026/PAD-UFES-20/mtl_vanilla/predictions_malignancy.csv",
+    "head": "DMA_malignancy",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 2026
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/d8_from_original_checkpoints/preds/pad_ufes20_seed123_predictions_d8.csv",
+    "head": "D8",
+    "rows": 460,
+    "named_seed": 123,
+    "stored_seed": 123
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/d8_from_original_checkpoints/preds/pad_ufes20_seed2026_predictions_d8.csv",
+    "head": "D8",
+    "rows": 460,
+    "named_seed": 2026,
+    "stored_seed": 2026
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/d8_from_original_checkpoints/preds/pad_ufes20_seed42_predictions_d8.csv",
+    "head": "D8",
+    "rows": 460,
+    "named_seed": 42,
+    "stored_seed": 42
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/d8_prediction_exports/preds/pad_ufes20_seed123_predictions_d8.csv",
+    "head": "D8",
+    "rows": 460,
+    "named_seed": 123,
+    "stored_seed": 123
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/d8_prediction_exports/preds/pad_ufes20_seed2026_predictions_d8.csv",
+    "head": "D8",
+    "rows": 460,
+    "named_seed": 2026,
+    "stored_seed": 2026
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/d8_prediction_exports/preds/pad_ufes20_seed42_predictions_d8.csv",
+    "head": "D8",
+    "rows": 460,
+    "named_seed": 42,
+    "stored_seed": 42
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seed123_predictions.csv",
+    "head": "D",
+    "rows": 460,
+    "named_seed": 123,
+    "stored_seed": 123
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seed123_predictions_age_group.csv",
+    "head": "DMA_agegroup",
+    "rows": 460,
+    "named_seed": 123,
+    "stored_seed": 123
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seed123_predictions_diagnosis.csv",
+    "head": "DMA_diagnosis",
+    "rows": 460,
+    "named_seed": 123,
+    "stored_seed": 123
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seed123_predictions_malignancy.csv",
+    "head": "DMA_malignancy",
+    "rows": 460,
+    "named_seed": 123,
+    "stored_seed": 123
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seed2026_predictions.csv",
+    "head": "D",
+    "rows": 460,
+    "named_seed": 2026,
+    "stored_seed": 2026
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seed2026_predictions_age_group.csv",
+    "head": "DMA_agegroup",
+    "rows": 460,
+    "named_seed": 2026,
+    "stored_seed": 2026
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seed2026_predictions_diagnosis.csv",
+    "head": "DMA_diagnosis",
+    "rows": 460,
+    "named_seed": 2026,
+    "stored_seed": 2026
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seed2026_predictions_malignancy.csv",
+    "head": "DMA_malignancy",
+    "rows": 460,
+    "named_seed": 2026,
+    "stored_seed": 2026
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seedunknown_predictions.csv",
+    "head": "D",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 42
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seedunknown_predictions_age_group.csv",
+    "head": "DMA_agegroup",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 42
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seedunknown_predictions_diagnosis.csv",
+    "head": "DMA_diagnosis",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 42
+  },
+  {
+    "source": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/research_results/predictions/pad_ufes20_seedunknown_predictions_malignancy.csv",
+    "head": "DMA_malignancy",
+    "rows": 460,
+    "named_seed": null,
+    "stored_seed": 42
+  }
+]

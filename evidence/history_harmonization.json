@@ -1,0 +1,22 @@
+{
+  "schema": [
+    "epoch",
+    "train_loss",
+    "val_loss",
+    "Accuracy",
+    "Balanced accuracy",
+    "Macro F1",
+    "Macro AUC"
+  ],
+  "DMA_mapping": {
+    "train_diagnosis": "train_loss",
+    "val_diagnosis_loss": "val_loss",
+    "val_diagnosis_accuracy": "Accuracy",
+    "val_diagnosis_balanced_accuracy": "Balanced accuracy",
+    "val_diagnosis_macro_f1": "Macro F1",
+    "val_diagnosis_auc": "Macro AUC"
+  },
+  "loss_semantics": "DMA canonical train_loss/val_loss are diagnosis-only losses, not weighted total multi-task loss. Original per-batch vs per-image averaging conventions are retained. Original 26-column histories retained under evidence/runs.",
+  "epoch_selection": "All supplied diagnosis predictions match the maximum Macro-F1 history epoch. Auxiliary predictions are used from that same checkpoint, without selecting a separate auxiliary epoch.",
+  "IDs": "Canonical prediction img_id values use basenames for alignment; original prediction bytes remain in evidence. Original manifest bytes are unchanged to preserve SHA-256."
+}

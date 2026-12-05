@@ -1,0 +1,23 @@
+[
+  {
+    "seed": 42,
+    "selected_original_server_path": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/d8_from_original_checkpoints/preds/pad_ufes20_seed42_predictions_d8.csv",
+    "candidate_relative_path": "evidence/prediction_candidates/79b4d884692de8a2/pad_ufes20_seed42_predictions_d8.csv",
+    "selected_source_sha256": "79b4d884692de8a23730738a2de585ff3e91d977edc5bddb760c7a2f30642c6c",
+    "selection_rule": "Use the d8_from_original_checkpoints export requested in this session, not the highest AUC. Alternative label predictions are identical; all alternatives retained."
+  },
+  {
+    "seed": 123,
+    "selected_original_server_path": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/d8_from_original_checkpoints/preds/pad_ufes20_seed123_predictions_d8.csv",
+    "candidate_relative_path": "evidence/prediction_candidates/607d3732e2681d87/pad_ufes20_seed123_predictions_d8.csv",
+    "selected_source_sha256": "607d3732e2681d8738b1f834369831a9f198e3f823d9fb1d66f79758ff6efc5f",
+    "selection_rule": "Use the d8_from_original_checkpoints export requested in this session, not the highest AUC. Alternative label predictions are identical; all alternatives retained."
+  },
+  {
+    "seed": 2026,
+    "selected_original_server_path": "/home/giangvien/MaiHa/Ubuntu_RTX5060Ti_Skin_Baselines/d8_from_original_checkpoints/preds/pad_ufes20_seed2026_predictions_d8.csv",
+    "candidate_relative_path": "evidence/prediction_candidates/9bc52fa96cc7aa2d/pad_ufes20_seed2026_predictions_d8.csv",
+    "selected_source_sha256": "9bc52fa96cc7aa2d9b9e9532bc96c980f1a06fa4bf3029c69af45eb78c6a4420",
+    "selection_rule": "Use the d8_from_original_checkpoints export requested in this session, not the highest AUC. Alternative label predictions are identical; all alternatives retained."
+  }
+]

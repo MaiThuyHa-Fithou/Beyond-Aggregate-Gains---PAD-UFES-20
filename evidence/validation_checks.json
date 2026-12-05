@@ -1,0 +1,362 @@
+[
+  {
+    "kind": "manifest",
+    "seed": 42,
+    "model": "late_fusion",
+    "rows": 2298,
+    "sha256": "852398c82955b14707dd212ddb9f49751c4e649cbcf9a23d666ebef0aee8342e",
+    "source": "/data/skin-baseline-outputs/PAD-UFES-20/late_fusion/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 42,
+    "model": "mtl_vanilla",
+    "rows": 2298,
+    "sha256": "852398c82955b14707dd212ddb9f49751c4e649cbcf9a23d666ebef0aee8342e",
+    "source": "/data/skin-baseline-outputs/PAD-UFES-20/mtl_vanilla/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 42,
+    "model": "metadata_mlp",
+    "rows": 2298,
+    "sha256": "852398c82955b14707dd212ddb9f49751c4e649cbcf9a23d666ebef0aee8342e",
+    "source": "/data/skin-baseline-outputs/PAD-UFES-20/metadata_mlp/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 42,
+    "model": "resnet50",
+    "rows": 2298,
+    "sha256": "852398c82955b14707dd212ddb9f49751c4e649cbcf9a23d666ebef0aee8342e",
+    "source": "/data/skin-baseline-outputs/PAD-UFES-20/resnet50/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 42,
+    "model": "swin_t",
+    "rows": 2298,
+    "sha256": "852398c82955b14707dd212ddb9f49751c4e649cbcf9a23d666ebef0aee8342e",
+    "source": "/data/skin-baseline-outputs/PAD-UFES-20/swin_t/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 42,
+    "model": "efficientnet_b0",
+    "rows": 2298,
+    "sha256": "852398c82955b14707dd212ddb9f49751c4e649cbcf9a23d666ebef0aee8342e",
+    "source": "/data/skin-baseline-outputs/PAD-UFES-20/efficientnet_b0/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "cross_model_manifest_sha256",
+    "seed": 42,
+    "all_six_present_and_identical": true
+  },
+  {
+    "kind": "manifest",
+    "seed": 123,
+    "model": "late_fusion",
+    "rows": 2298,
+    "sha256": "1f769f014afa43183e7fcc251b9652c9e2aa0ef08ff20514bff92a762e21bb3e",
+    "source": "/data/skin-baseline-outputs/seed_123/PAD-UFES-20/late_fusion/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 123,
+    "model": "mtl_vanilla",
+    "rows": 2298,
+    "sha256": "1f769f014afa43183e7fcc251b9652c9e2aa0ef08ff20514bff92a762e21bb3e",
+    "source": "/data/skin-baseline-outputs/seed_123/PAD-UFES-20/mtl_vanilla/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 123,
+    "model": "metadata_mlp",
+    "rows": 2298,
+    "sha256": "1f769f014afa43183e7fcc251b9652c9e2aa0ef08ff20514bff92a762e21bb3e",
+    "source": "/data/skin-baseline-outputs/seed_123/PAD-UFES-20/metadata_mlp/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 123,
+    "model": "resnet50",
+    "rows": 2298,
+    "sha256": "1f769f014afa43183e7fcc251b9652c9e2aa0ef08ff20514bff92a762e21bb3e",
+    "source": "/data/skin-baseline-outputs/seed_123/PAD-UFES-20/resnet50/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 123,
+    "model": "swin_t",
+    "rows": 2298,
+    "sha256": "1f769f014afa43183e7fcc251b9652c9e2aa0ef08ff20514bff92a762e21bb3e",
+    "source": "/data/skin-baseline-outputs/seed_123/PAD-UFES-20/swin_t/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 123,
+    "model": "efficientnet_b0",
+    "rows": 2298,
+    "sha256": "1f769f014afa43183e7fcc251b9652c9e2aa0ef08ff20514bff92a762e21bb3e",
+    "source": "/data/skin-baseline-outputs/seed_123/PAD-UFES-20/efficientnet_b0/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "cross_model_manifest_sha256",
+    "seed": 123,
+    "all_six_present_and_identical": true
+  },
+  {
+    "kind": "manifest",
+    "seed": 2026,
+    "model": "late_fusion",
+    "rows": 2298,
+    "sha256": "075ece13b75649d207f269a3000b07c61809ccc05593dd1d71a14797704bc6f1",
+    "source": "/data/skin-baseline-outputs/seed_2026/PAD-UFES-20/late_fusion/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 2026,
+    "model": "mtl_vanilla",
+    "rows": 2298,
+    "sha256": "075ece13b75649d207f269a3000b07c61809ccc05593dd1d71a14797704bc6f1",
+    "source": "/data/skin-baseline-outputs/seed_2026/PAD-UFES-20/mtl_vanilla/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 2026,
+    "model": "metadata_mlp",
+    "rows": 2298,
+    "sha256": "075ece13b75649d207f269a3000b07c61809ccc05593dd1d71a14797704bc6f1",
+    "source": "/data/skin-baseline-outputs/seed_2026/PAD-UFES-20/metadata_mlp/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 2026,
+    "model": "resnet50",
+    "rows": 2298,
+    "sha256": "075ece13b75649d207f269a3000b07c61809ccc05593dd1d71a14797704bc6f1",
+    "source": "/data/skin-baseline-outputs/seed_2026/PAD-UFES-20/resnet50/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 2026,
+    "model": "swin_t",
+    "rows": 2298,
+    "sha256": "075ece13b75649d207f269a3000b07c61809ccc05593dd1d71a14797704bc6f1",
+    "source": "/data/skin-baseline-outputs/seed_2026/PAD-UFES-20/swin_t/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "manifest",
+    "seed": 2026,
+    "model": "efficientnet_b0",
+    "rows": 2298,
+    "sha256": "075ece13b75649d207f269a3000b07c61809ccc05593dd1d71a14797704bc6f1",
+    "source": "/data/skin-baseline-outputs/seed_2026/PAD-UFES-20/efficientnet_b0/actual_split_manifest.csv",
+    "patients_in_multiple_splits": 0
+  },
+  {
+    "kind": "cross_model_manifest_sha256",
+    "seed": 2026,
+    "all_six_present_and_identical": true
+  },
+  {
+    "kind": "history",
+    "target": "history/D_seed42.csv",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_loss",
+      "val_loss",
+      "Accuracy",
+      "Balanced accuracy",
+      "Macro F1",
+      "Macro AUC"
+    ]
+  },
+  {
+    "kind": "history",
+    "target": "history/DMA_seed42.csv",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_total",
+      "train_diagnosis",
+      "train_malignancy",
+      "train_age_group",
+      "val_diagnosis_accuracy",
+      "val_malignancy_accuracy",
+      "val_age_group_accuracy",
+      "val_diagnosis_loss",
+      "val_malignancy_loss",
+      "val_age_group_loss",
+      "val_diagnosis_balanced_accuracy",
+      "val_diagnosis_macro_f1",
+      "val_diagnosis_sensitivity",
+      "val_diagnosis_specificity",
+      "val_diagnosis_auc",
+      "val_malignancy_balanced_accuracy",
+      "val_malignancy_macro_f1",
+      "val_malignancy_sensitivity",
+      "val_malignancy_specificity",
+      "val_malignancy_auc",
+      "val_age_group_balanced_accuracy",
+      "val_age_group_macro_f1",
+      "val_age_group_sensitivity",
+      "val_age_group_specificity",
+      "val_age_group_auc"
+    ]
+  },
+  {
+    "kind": "history",
+    "target": "history/D8_seed42.csv",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_loss",
+      "val_loss",
+      "Accuracy",
+      "Balanced accuracy",
+      "Macro F1",
+      "Macro AUC"
+    ]
+  },
+  {
+    "kind": "history",
+    "target": "history/D_seed123.csv",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_loss",
+      "val_loss",
+      "Accuracy",
+      "Balanced accuracy",
+      "Macro F1",
+      "Macro AUC"
+    ]
+  },
+  {
+    "kind": "history",
+    "target": "history/DMA_seed123.csv",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_total",
+      "train_diagnosis",
+      "train_malignancy",
+      "train_age_group",
+      "val_diagnosis_accuracy",
+      "val_malignancy_accuracy",
+      "val_age_group_accuracy",
+      "val_diagnosis_loss",
+      "val_malignancy_loss",
+      "val_age_group_loss",
+      "val_diagnosis_balanced_accuracy",
+      "val_diagnosis_macro_f1",
+      "val_diagnosis_sensitivity",
+      "val_diagnosis_specificity",
+      "val_diagnosis_auc",
+      "val_malignancy_balanced_accuracy",
+      "val_malignancy_macro_f1",
+      "val_malignancy_sensitivity",
+      "val_malignancy_specificity",
+      "val_malignancy_auc",
+      "val_age_group_balanced_accuracy",
+      "val_age_group_macro_f1",
+      "val_age_group_sensitivity",
+      "val_age_group_specificity",
+      "val_age_group_auc"
+    ]
+  },
+  {
+    "kind": "history",
+    "target": "history/D8_seed123.csv",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_loss",
+      "val_loss",
+      "Accuracy",
+      "Balanced accuracy",
+      "Macro F1",
+      "Macro AUC"
+    ]
+  },
+  {
+    "kind": "history",
+    "target": "history/D_seed2026.csv",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_loss",
+      "val_loss",
+      "Accuracy",
+      "Balanced accuracy",
+      "Macro F1",
+      "Macro AUC"
+    ]
+  },
+  {
+    "kind": "history",
+    "target": "history/DMA_seed2026.csv",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_total",
+      "train_diagnosis",
+      "train_malignancy",
+      "train_age_group",
+      "val_diagnosis_accuracy",
+      "val_malignancy_accuracy",
+      "val_age_group_accuracy",
+      "val_diagnosis_loss",
+      "val_malignancy_loss",
+      "val_age_group_loss",
+      "val_diagnosis_balanced_accuracy",
+      "val_diagnosis_macro_f1",
+      "val_diagnosis_sensitivity",
+      "val_diagnosis_specificity",
+      "val_diagnosis_auc",
+      "val_malignancy_balanced_accuracy",
+      "val_malignancy_macro_f1",
+      "val_malignancy_sensitivity",
+      "val_malignancy_specificity",
+      "val_malignancy_auc",
+      "val_age_group_balanced_accuracy",
+      "val_age_group_macro_f1",
+      "val_age_group_sensitivity",
+      "val_age_group_specificity",
+      "val_age_group_auc"
+    ]
+  },
+  {
+    "kind": "history",
+    "target": "history/D8_seed2026.csv",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_loss",
+      "val_loss",
+      "Accuracy",
+      "Balanced accuracy",
+      "Macro F1",
+      "Macro AUC"
+    ]
+  }
+]
